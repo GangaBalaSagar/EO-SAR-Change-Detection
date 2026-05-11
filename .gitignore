@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+env/
+.Python
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset
+data/
+*.tif
+
+# Build/cache
+build/
+dist/
+.cache/
+
+# Logs
+*.log
+
+# Model checkpoints / weights
+outputs/checkpoints/
+*.h5
+*.ckpt
+*.pth
+*.safetensors
+
+# ZIP files
+*.zip
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
